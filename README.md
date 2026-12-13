@@ -32,12 +32,14 @@ This tree is a Python 3 port of PEOC 1.0 (numpy, scipy, matplotlib). With the sa
 
 # Usage
 
-To run simulations :
-- check the Python version of your computer, then, 
-- in a terminal, go in the current directory,
-- run the script main_script.py in the terminal using the Python 2 call
-associated to your computer version
-	ex : ````python main_script.py````	or	````python2.7 main_script.py````
+Requires Python 3 with `numpy`, `scipy`, and `matplotlib`.
+
+To run simulations interactively:
+- ensure Python 3 and the required packages (`numpy`, `scipy`, `matplotlib`) are installed,
+- in a terminal, navigate to the repository directory,
+- run `main_script.py` with Python 3:
+	`python3 main_script.py`
+  (or use the non-interactive CLI `python3 run.py -h` described above).
 
 The script 'main_script' allows to realize simulations with news parameters (which are to be enter in the global_parameters files) or to realize additional actions for an old set of parameters.
 
